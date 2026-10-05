@@ -1,3 +1,14 @@
+## 🛠️️ Outils & Environnement
+- IntelliJ IDEA Community Edition : Java Spring Boot
+
+- Visual Studio Code : Javascript
+
+- Looping : Modélisation BDD
+
+- Postman : Collections et Variables pour organiser et configurer les requêtes
+
+Excalidraw : Schémas et tableaux blancs collaboratifs
+
 ## 🔄 Workflow & Structure des issues
 
 1. **Issue Métier (Product Owner)** : Définit le besoin fonctionnel.
