@@ -29,13 +29,6 @@ git commit -m "feat: description #12"          # lien simple sans fermer
 * **`integration`** : Branche de tests (staging). On y merge depuis `develop` quand un déploiement en environnement de recette est requis.
 * **`main`** : Branche de production. héberge le code stable et livré/livrable.
 
-### Conventions de nommage des branches
-
-```text
-feature/nom-de-la-feature
-fix/description-du-bug
-```
-
 ---
 
 ## 🔀 Pull Requests & Code Review
