@@ -7,7 +7,7 @@
 
 - Postman : Collections et Variables pour organiser et configurer les requêtes
 
-- Excalidraw : Schémas et tableaux blancs collaboratifs
+- Excalidraw : Charte graphique & Wireframes
 
 ## 🔄 Workflow & Structure des issues
 
