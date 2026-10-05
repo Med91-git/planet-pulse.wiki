@@ -34,7 +34,6 @@ git commit -m "feat: description #12"          # lien simple sans fermer
 ```text
 feature/nom-de-la-feature
 fix/description-du-bug
-
 ```
 
 ---
