@@ -4,7 +4,7 @@
 2. **Issue Technique (Dev)** : Chaque issue métier est liée à une issue technique.
 3. **Sous-issues techniques** : L'issue dev est découpée en sous-issues plus fines.
 * Les **commits** se font uniquement sur ces sous-issues.
-* Elles sont catégorisées avec des **labels** (`Front`, `Back`, `BDD`, etc.).
+* Elles sont catégorisées par sections (`Front`, `Back`, `BDD`) et contiennent les tâches accompagnées des checkboxes .
 
 ---
 
